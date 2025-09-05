@@ -1,0 +1,17 @@
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\bin\Debug\net8.0\ConsoleLiteDB.exe
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\bin\Debug\net8.0\ConsoleLiteDB.deps.json
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\bin\Debug\net8.0\ConsoleLiteDB.runtimeconfig.json
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\bin\Debug\net8.0\ConsoleLiteDB.dll
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\bin\Debug\net8.0\ConsoleLiteDB.pdb
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\bin\Debug\net8.0\LiteDB.dll
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleLiteDB.csproj.AssemblyReference.cache
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleLiteDB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleLiteDB.AssemblyInfoInputs.cache
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleLiteDB.AssemblyInfo.cs
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleLiteDB.csproj.CoreCompileInputs.cache
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleL.045B32A3.Up2Date
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleLiteDB.dll
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\refint\ConsoleLiteDB.dll
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleLiteDB.pdb
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ConsoleLiteDB.genruntimeconfig.cache
+C:\Users\alexs\OneDrive\Escritorio\Test\ConsoleLiteDB\ConsoleLiteDB\obj\Debug\net8.0\ref\ConsoleLiteDB.dll
